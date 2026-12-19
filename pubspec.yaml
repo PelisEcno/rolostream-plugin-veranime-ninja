@@ -1,0 +1,15 @@
+name: veranime_ninja_plugin
+description: Plugin de Anime Ninja (veranime.ninja) para RoloStream.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  dio: ^5.7.0
+  html: ^0.15.4
+  rolostream_core:
+    git:
+      url: https://github.com/PelisEcno/rolostream_core
+      ref: main
