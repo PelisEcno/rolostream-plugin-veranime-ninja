@@ -271,7 +271,8 @@ class VeranimeNinjaPlugin {
     'playmogo': 'Doodstream', 'dood': 'Doodstream', 'dsvplay': 'Doodstream',
     'mixdrop': 'Mixdrop', 'mixdroop': 'Mixdrop', 'mxdrop': 'Mixdrop', 'streamtape': 'Streamtape',
     'streamwish': 'Streamwish', 'swish': 'Streamwish', 'vibuxer': 'Streamwish',
-    'vidhide': 'VidHide', 'morencius': 'VidHide', 'earnvids': 'VidHide',
+    // EarnVids/morencius redirigen a vidhigh-play.com: extractor `vidhigh` del proxy.
+    'vidhide': 'VidHide', 'morencius': 'VidHigh', 'earnvids': 'VidHigh', 'vidhigh': 'VidHigh',
     'zilla-networks': 'Zilla', 'uns.bio': 'UPNShare', 'upns': 'UPNShare',
     'yourupload': 'YourUpload', 'ok.ru': 'Okru', 'uqload': 'Uqload',
     'mega.nz': 'Mega', 'mediafire': 'Mediafire',
